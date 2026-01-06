@@ -1,6 +1,8 @@
 body {
     background-color: white;
     margin: 0;
+    font-family: Arial, sans-serif;
+    padding: 0;
 }
 .Glaw {
     display: flex;
@@ -35,12 +37,60 @@ body {
     color: #ffffff;
     margin: 0;
 }
-.Ban img {
-    display: block;
-    width: 102%;
-    height: auto;
-    margin: 0;
+
+
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  padding: 0px;
+  margin-left: 200px;
+  gap: 6px; /* Отступ между кнопками */
+  align-items: center;
+  background-color: rgb(0, 59, 142);
 }
+
+/* Полоса навигации должна занимать всю ширину — фон и вертикальные отступы */
+.travel-nav {
+  background-color: rgb(0, 59, 142);
+  padding: 8px 0; /* убирает белые линии сверху/снизу */
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px; /* Скругление углов */
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: 1px solid transparent; /* Прозрачная рамка по умолчанию */
+}
+
+/* Эффект при наведении */
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Стиль для активного элемента (без белой рамки) */
+.nav-item.active {
+  border: none;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.icon {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.text {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+
+
 .Kras {
     margin: 0;
     font-size: 27px;
